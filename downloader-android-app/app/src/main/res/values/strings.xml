@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">丰巢应用管家</string>
+    <string name="app_list_title">应用管理</string>
+    <string name="app_version">版本</string>
+    <string name="app_open">打开</string>
+    <string name="back">返回</string>
+    <string name="update_available">有可用更新</string>
+    <string name="check_update">检查更新</string>
+</resources>
+
